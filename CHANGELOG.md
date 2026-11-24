@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.36 — 2026-11-24
+- targetSdk/compileSdk 36 + AGP 8.9.1 (Google Play API-36 requirement). No functional changes. Verified on Android 16 emulator: launch, rotate, tablet resize — no crashes; layout identical to 1.0.1.35.
+
+
 ## v1.0.1.35 — 2026-11-01
 - Fix (crash): Start Scan no longer kills the app. The scan screen's cell list was a LazyColumn nested inside a vertically scrolling Column, which threw IllegalStateException the moment the screen opened in 1.0.1.34. Header, controls and the cell grid now live in one LazyColumn, so the screen still scrolls on short and landscape viewports.
 
