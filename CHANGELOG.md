@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.37 — 2026-12-17
+- Fix: Export All and per-carrier CSV now export every discovered PCI from the on-device database instead of the live scan buffer, which produced a header-only file whenever scanning was idle.
+
+
 ## v1.0.1.36 — 2026-11-24
 - targetSdk/compileSdk 36 + AGP 8.9.1 (Google Play API-36 requirement). No functional changes. Verified on Android 16 emulator: launch, rotate, tablet resize — no crashes; layout identical to 1.0.1.35.
 
