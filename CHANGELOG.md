@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.39 — 2026-12-23
+- Timing Advance is now logged the first time a cell is heard (or when the reported TA itself changes) and exported as TA + Distance_m (metres to the tower) on that reading's CSV row. A cell heard again on a later drive logs its own TA at that drive's position, so the same cell accumulates (position, distance) pairs across drives for triangulation. LTE only — Android does not expose 5G NR timing advance.
+
+
 ## v1.0.1.38 — 2026-12-23
 - Export All now carries the full data: the recorded drive-test readings (one row per poll — timestamp, position, carrier, band, PCI, channel, RSRP, SNR, RSRQ, TAC, registered flag) when a recording exists, or the discovered-PCI summary with persisted signal values when none does. Signal columns no longer come out blank after the app restarts, Registered reports the real serving cell, unknown readings stay blank instead of 0, and readings with no GPS fix no longer write 0,0 coordinates.
 
