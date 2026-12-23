@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.38 — 2026-12-23
+- Export All now carries the full data: the recorded drive-test readings (one row per poll — timestamp, position, carrier, band, PCI, channel, RSRP, SNR, RSRQ, TAC, registered flag) when a recording exists, or the discovered-PCI summary with persisted signal values when none does. Signal columns no longer come out blank after the app restarts, Registered reports the real serving cell, unknown readings stay blank instead of 0, and readings with no GPS fix no longer write 0,0 coordinates.
+
+
 ## v1.0.1.37 — 2026-12-17
 - Fix: Export All and per-carrier CSV now export every discovered PCI from the on-device database instead of the live scan buffer, which produced a header-only file whenever scanning was idle.
 
