@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.40 — 2026-12-23
+- What's New in the app now lists 1.0.1.35 through 1.0.1.39: the Start Scan crash fix, Android 15 target, Export All reading the database, the full recorded trace export (real signal columns, registered flag, blank instead of zero), and timing advance (TA + Distance_m on first hearing of a cell).
+
+
 ## v1.0.1.39 — 2026-12-23
 - Timing Advance is now logged the first time a cell is heard (or when the reported TA itself changes) and exported as TA + Distance_m (metres to the tower) on that reading's CSV row. A cell heard again on a later drive logs its own TA at that drive's position, so the same cell accumulates (position, distance) pairs across drives for triangulation. LTE only — Android does not expose 5G NR timing advance.
 
