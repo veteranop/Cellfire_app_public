@@ -4,6 +4,11 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.41 — 2026-12-27
+- Fixed: the scan notification now shows in the notification shade on Android 13 and newer. The app asks for notification permission the next time you open the scan screen; scanning works either way.
+- Fixed: the notification no longer comes back after a scan is stopped.
+
+
 ## v1.0.1.40 — 2026-12-23
 - What's New in the app now lists 1.0.1.35 through 1.0.1.39: the Start Scan crash fix, Android 15 target, Export All reading the database, the full recorded trace export (real signal columns, registered flag, blank instead of zero), and timing advance (TA + Distance_m on first hearing of a cell).
 
