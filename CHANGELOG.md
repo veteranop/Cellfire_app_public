@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.42 — 2026-12-27
+- Home screen invites you to help test CellFire on Google Play. Join the test for 14 days in a row and get full access to all CellFire software for life. Tap No thanks and it will not come back.
+
+
 ## v1.0.1.41 — 2026-12-27
 - Fixed: the scan notification now shows in the notification shade on Android 13 and newer. The app asks for notification permission the next time you open the scan screen; scanning works either way.
 - Fixed: the notification no longer comes back after a scan is stopped.
