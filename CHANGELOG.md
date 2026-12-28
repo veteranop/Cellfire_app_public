@@ -4,6 +4,10 @@ All notable changes to the Cellfire app are listed here, newest first.
 
 ---
 
+## v1.0.1.43 — 2026-12-27
+- Occasional CellFire news can now appear on the home screen. Dismiss a message and it will not come back.
+
+
 ## v1.0.1.42 — 2026-12-27
 - Home screen invites you to help test CellFire on Google Play. Join the test for 14 days in a row and get full access to all CellFire software for life. Tap No thanks and it will not come back.
 
